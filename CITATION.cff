@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite the paper and this repositor
 title: "Code and data for ‘All-optical neurons from radiation pressure and total internal reflection’"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25478902
 date-released: 2026-12-21
 repository-code: "https://github.com/muyingjie71-oss/micromirror-neuron"
 license:
