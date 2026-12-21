@@ -22,8 +22,8 @@ import matplotlib.pyplot as plt                                          # noqa:
 ed_style()
 
 # Numbers of the cited works in the reference list of the paper
-REFS = {"Li 2023": 10, "Feldmann 2019": 11, "Zuo 2019": 12, "Canora 2025": 37, "Bandyopadhyay 2024": 4, "Feng 2025": 38,
-        "Wang 2023": 5, "Sun 2026": 39, "Michaeli 2026": 24, "Xia 2024": 18}
+REFS = {"Li 2023": 10, "Feldmann 2019": 11, "Zuo 2019": 12, "Canora 2025": 36, "Bandyopadhyay 2024": 4, "Feng 2025": 37,
+        "Wang 2023": 5, "Sun 2026": 38, "Michaeli 2026": 24, "Xia 2024": 18}
 
 
 def ref(*works, note=""):
