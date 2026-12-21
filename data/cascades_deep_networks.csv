@@ -1,0 +1,7 @@
+kind,dataset,layers,lr,seed,test,noise_off,best_epoch
+mirror,fashion,16,0.0003,1,86.4,87.48,99
+mirror,fashion,16,0.0003,2,86.65,87.62,99
+mirror,fashion,16,0.0003,3,86.34,87.52,100
+mirror,fashion,16,0.0003,4,86.24,87.8,100
+mirror,fashion,32,3e-05,0,70.95,74.18,98
+mirror,fashion,32,0.0001,0,77.76,79.09,96

@@ -1,0 +1,241 @@
+part,dataset,setting,depth,seed,lr,test_acc,noise_off_test_acc,best_epoch,epochs
+B,cifar10,linear,1,0,0.0001,40.64,,7,100
+B,cifar10,linear,1,1,0.0001,40.89,,23,100
+B,cifar10,linear,1,2,0.0001,40.76,,8,100
+B,cifar10,linear,1,3,0.0001,40.43,,10,100
+B,cifar10,linear,1,4,0.0001,40.72,,15,100
+B,cifar10,relu,1,0,0.01,48.48,,77,100
+B,cifar10,relu,1,1,0.01,49.03,,66,100
+B,cifar10,relu,1,2,0.01,48.72,,65,100
+B,cifar10,relu,1,3,0.01,48.89,,77,100
+B,cifar10,relu,1,4,0.01,48.68,,66,100
+A,cifar10,tir swing 30,1,0,0.0001,50.72,,97,100
+A,cifar10,tir swing 30,1,1,0.0001,50.29,,99,100
+A,cifar10,tir swing 30,1,2,0.0001,49.49,,91,100
+A,cifar10,tir swing 30,1,3,0.0001,49.56,,94,100
+A,cifar10,tir swing 30,1,4,0.0001,49.65,,88,100
+A,cifar10,surface swing 30,1,0,0.0001,49.87,,100,100
+A,cifar10,surface swing 30,1,1,0.0001,49.33,,94,100
+A,cifar10,surface swing 30,1,2,0.0001,49.19,,94,100
+A,cifar10,surface swing 30,1,3,0.0001,48.9,,93,100
+A,cifar10,surface swing 30,1,4,0.0001,50.14,,99,100
+A,cifar10,tir swing 10,1,0,0.0001,50.25,,89,100
+A,cifar10,tir swing 10,1,1,0.0001,49.95,,96,100
+A,cifar10,tir swing 10,1,2,0.0001,49.98,,94,100
+A,cifar10,tir swing 10,1,3,0.0001,49.18,,93,100
+A,cifar10,tir swing 10,1,4,0.0001,49.87,,100,100
+A,cifar10,surface swing 10,1,0,0.0003,47.82,,96,100
+A,cifar10,surface swing 10,1,1,0.0003,48.17,,99,100
+A,cifar10,surface swing 10,1,2,0.0003,47.03,,92,100
+A,cifar10,surface swing 10,1,3,0.0003,47.58,,93,100
+A,cifar10,surface swing 10,1,4,0.0003,48.19,,98,100
+A,cifar10,tir swing 3,1,0,0.0003,49.29,,96,100
+A,cifar10,tir swing 3,1,1,0.0003,48.76,,97,100
+A,cifar10,tir swing 3,1,2,0.0003,48.39,,92,100
+A,cifar10,tir swing 3,1,3,0.0003,48.18,,93,100
+A,cifar10,tir swing 3,1,4,0.0003,48.07,,98,100
+A,cifar10,surface swing 3,1,0,0.0003,46.88,,100,100
+A,cifar10,surface swing 3,1,1,0.0003,46.6,,99,100
+A,cifar10,surface swing 3,1,2,0.0003,46.6,,95,100
+A,cifar10,surface swing 3,1,3,0.0003,46.45,,93,100
+A,cifar10,surface swing 3,1,4,0.0003,46.56,,98,100
+A,cifar10,tir swing 1,1,0,0.0003,48.99,,98,100
+A,cifar10,tir swing 1,1,1,0.0003,48.35,,99,100
+A,cifar10,tir swing 1,1,2,0.0003,48.23,,96,100
+A,cifar10,tir swing 1,1,3,0.0003,48.01,,100,100
+A,cifar10,tir swing 1,1,4,0.0003,49.03,,100,100
+A,cifar10,surface swing 1,1,0,0.0003,41.92,,97,100
+A,cifar10,surface swing 1,1,1,0.0003,41.87,,92,100
+A,cifar10,surface swing 1,1,2,0.0003,41.53,,98,100
+A,cifar10,surface swing 1,1,3,0.0003,41.99,,97,100
+A,cifar10,surface swing 1,1,4,0.0003,41.12,,98,100
+B,fashion,linear,1,0,0.001,84.16,,22,100
+B,fashion,linear,1,1,0.001,84.1,,81,100
+B,fashion,linear,1,2,0.001,84.3,,95,100
+B,fashion,linear,1,3,0.001,84.25,,34,100
+B,fashion,linear,1,4,0.001,84.33,,50,100
+B,fashion,relu,1,0,0.001,88.32,,31,100
+B,fashion,relu,1,1,0.001,88.41,,45,100
+B,fashion,relu,1,2,0.001,88.36,,73,100
+B,fashion,relu,1,3,0.001,88.34,,39,100
+B,fashion,relu,1,4,0.001,88.14,,51,100
+A,fashion,tir swing 30,1,0,0.0003,87.09,,99,100
+A,fashion,tir swing 30,1,1,0.0003,87.54,,97,100
+A,fashion,tir swing 30,1,2,0.0003,87.77,,94,100
+A,fashion,tir swing 30,1,3,0.0003,87.65,,99,100
+A,fashion,tir swing 30,1,4,0.0003,87.35,,94,100
+A,fashion,surface swing 30,1,0,0.0003,87.1,,100,100
+A,fashion,surface swing 30,1,1,0.0003,86.97,,96,100
+A,fashion,surface swing 30,1,2,0.0003,86.87,,98,100
+A,fashion,surface swing 30,1,3,0.0003,87.14,,100,100
+A,fashion,surface swing 30,1,4,0.0003,86.91,,99,100
+A,fashion,tir swing 10,1,0,0.0003,87.15,,95,100
+A,fashion,tir swing 10,1,1,0.0003,87.06,,97,100
+A,fashion,tir swing 10,1,2,0.0003,87.14,,93,100
+A,fashion,tir swing 10,1,3,0.0003,87.31,,99,100
+A,fashion,tir swing 10,1,4,0.0003,87.11,,99,100
+A,fashion,surface swing 10,1,0,0.0003,86.44,,94,100
+A,fashion,surface swing 10,1,1,0.0003,86.39,,90,100
+A,fashion,surface swing 10,1,2,0.0003,86.73,,93,100
+A,fashion,surface swing 10,1,3,0.0003,86.75,,100,100
+A,fashion,surface swing 10,1,4,0.0003,86.15,,87,100
+A,fashion,tir swing 3,1,0,0.0003,86.76,,89,100
+A,fashion,tir swing 3,1,1,0.0003,86.87,,95,100
+A,fashion,tir swing 3,1,2,0.0003,86.95,,99,100
+A,fashion,tir swing 3,1,3,0.0003,87.12,,100,100
+A,fashion,tir swing 3,1,4,0.0003,86.92,,100,100
+A,fashion,surface swing 3,1,0,0.0003,86.01,,97,100
+A,fashion,surface swing 3,1,1,0.0003,85.52,,95,100
+A,fashion,surface swing 3,1,2,0.0003,85.91,,99,100
+A,fashion,surface swing 3,1,3,0.0003,85.53,,99,100
+A,fashion,surface swing 3,1,4,0.0003,85.27,,96,100
+A,fashion,tir swing 1,1,0,0.0003,87.11,,97,100
+A,fashion,tir swing 1,1,1,0.0003,86.38,,95,100
+A,fashion,tir swing 1,1,2,0.0003,86.82,,99,100
+A,fashion,tir swing 1,1,3,0.0003,86.65,,100,100
+A,fashion,tir swing 1,1,4,0.0003,87.08,,96,100
+A,fashion,surface swing 1,1,0,0.0003,82.12,,87,100
+A,fashion,surface swing 1,1,1,0.0003,82.09,,92,100
+A,fashion,surface swing 1,1,2,0.0003,82.43,,95,100
+A,fashion,surface swing 1,1,3,0.0003,82.1,,99,100
+A,fashion,surface swing 1,1,4,0.0003,81.9,,97,100
+B,mnist,linear,1,0,0.0003,92.57,,46,100
+B,mnist,linear,1,1,0.0003,92.51,,27,100
+B,mnist,linear,1,2,0.0003,92.62,,16,100
+B,mnist,linear,1,3,0.0003,92.44,,11,100
+B,mnist,linear,1,4,0.0003,92.67,,35,100
+B,mnist,relu,1,0,0.01,97.62,,97,100
+B,mnist,relu,1,1,0.01,97.77,,97,100
+B,mnist,relu,1,2,0.01,97.54,,87,100
+B,mnist,relu,1,3,0.01,97.71,,91,100
+B,mnist,relu,1,4,0.01,97.89,,81,100
+A,mnist,tir swing 30,1,0,0.0003,97.53,,94,100
+A,mnist,tir swing 30,1,1,0.0003,97.5,,95,100
+A,mnist,tir swing 30,1,2,0.0003,97.5,,89,100
+A,mnist,tir swing 30,1,3,0.0003,97.64,,92,100
+A,mnist,tir swing 30,1,4,0.0003,97.61,,87,100
+A,mnist,surface swing 30,1,0,0.0003,97.58,,95,100
+A,mnist,surface swing 30,1,1,0.0003,97.53,,88,100
+A,mnist,surface swing 30,1,2,0.0003,97.49,,86,100
+A,mnist,surface swing 30,1,3,0.0003,97.5,,85,100
+A,mnist,surface swing 30,1,4,0.0003,97.57,,93,100
+A,mnist,tir swing 10,1,0,0.0003,97.47,,94,100
+A,mnist,tir swing 10,1,1,0.0003,97.72,,100,100
+A,mnist,tir swing 10,1,2,0.0003,97.5,,87,100
+A,mnist,tir swing 10,1,3,0.0003,97.73,,98,100
+A,mnist,tir swing 10,1,4,0.0003,97.83,,94,100
+A,mnist,surface swing 10,1,0,0.0003,97.24,,90,100
+A,mnist,surface swing 10,1,1,0.0003,97.55,,100,100
+A,mnist,surface swing 10,1,2,0.0003,97.4,,88,100
+A,mnist,surface swing 10,1,3,0.0003,97.17,,92,100
+A,mnist,surface swing 10,1,4,0.0003,97.26,,99,100
+A,mnist,tir swing 3,1,0,0.0003,97.54,,91,100
+A,mnist,tir swing 3,1,1,0.0003,97.48,,82,100
+A,mnist,tir swing 3,1,2,0.0003,97.49,,93,100
+A,mnist,tir swing 3,1,3,0.0003,97.58,,99,100
+A,mnist,tir swing 3,1,4,0.0003,97.51,,85,100
+A,mnist,surface swing 3,1,0,0.0003,96.38,,93,100
+A,mnist,surface swing 3,1,1,0.0003,96.61,,100,100
+A,mnist,surface swing 3,1,2,0.0003,96.37,,95,100
+A,mnist,surface swing 3,1,3,0.0003,96.5,,97,100
+A,mnist,surface swing 3,1,4,0.0003,96.62,,91,100
+A,mnist,tir swing 1,1,0,0.0003,97.57,,97,100
+A,mnist,tir swing 1,1,1,0.0003,97.5,,95,100
+A,mnist,tir swing 1,1,2,0.0003,97.39,,92,100
+A,mnist,tir swing 1,1,3,0.0003,97.65,,94,100
+A,mnist,tir swing 1,1,4,0.0003,97.4,,99,100
+A,mnist,surface swing 1,1,0,0.0003,92.76,,89,100
+A,mnist,surface swing 1,1,1,0.0003,93.34,,100,100
+A,mnist,surface swing 1,1,2,0.0003,92.98,,92,100
+A,mnist,surface swing 1,1,3,0.0003,92.76,,95,100
+A,mnist,surface swing 1,1,4,0.0003,92.72,,87,100
+B,blood,linear,1,0,0.03,80.36,,86,100
+B,blood,linear,1,1,0.03,79.71,,76,100
+B,blood,linear,1,2,0.03,80.71,,91,100
+B,blood,linear,1,3,0.03,80.04,,63,100
+B,blood,linear,1,4,0.03,79.74,,87,100
+B,blood,relu,1,0,0.003,82.87,,27,100
+B,blood,relu,1,1,0.003,82.08,,81,100
+B,blood,relu,1,2,0.003,83.81,,84,100
+B,blood,relu,1,3,0.003,83.16,,33,100
+B,blood,relu,1,4,0.003,82.67,,42,100
+A,blood,tir swing 30,1,0,0.0003,83.4,,100,100
+A,blood,tir swing 30,1,1,0.0003,83.54,,90,100
+A,blood,tir swing 30,1,2,0.0003,84.19,,100,100
+A,blood,tir swing 30,1,3,0.0003,83.48,,98,100
+A,blood,tir swing 30,1,4,0.0003,84.62,,97,100
+A,blood,surface swing 30,1,0,0.0003,83.54,,95,100
+A,blood,surface swing 30,1,1,0.0003,83.48,,92,100
+A,blood,surface swing 30,1,2,0.0003,84.07,,98,100
+A,blood,surface swing 30,1,3,0.0003,83.28,,94,100
+A,blood,surface swing 30,1,4,0.0003,84.36,,99,100
+A,blood,tir swing 10,1,0,0.0003,84.24,,99,100
+A,blood,tir swing 10,1,1,0.0003,83.72,,86,100
+A,blood,tir swing 10,1,2,0.0003,83.05,,94,100
+A,blood,tir swing 10,1,3,0.0003,83.13,,98,100
+A,blood,tir swing 10,1,4,0.0003,83.43,,88,100
+A,blood,surface swing 10,1,0,0.0003,83.63,,90,100
+A,blood,surface swing 10,1,1,0.0003,81.32,,92,100
+A,blood,surface swing 10,1,2,0.0003,83.63,,94,100
+A,blood,surface swing 10,1,3,0.0003,83.72,,100,100
+A,blood,surface swing 10,1,4,0.0003,83.89,,96,100
+A,blood,tir swing 3,1,0,0.0003,83.1,,87,100
+A,blood,tir swing 3,1,1,0.0003,84.33,,98,100
+A,blood,tir swing 3,1,2,0.0003,83.05,,99,100
+A,blood,tir swing 3,1,3,0.0003,83.57,,100,100
+A,blood,tir swing 3,1,4,0.0003,83.84,,92,100
+A,blood,surface swing 3,1,0,0.001,81.12,,96,100
+A,blood,surface swing 3,1,1,0.001,81.26,,98,100
+A,blood,surface swing 3,1,2,0.001,78.4,,97,100
+A,blood,surface swing 3,1,3,0.001,80.56,,100,100
+A,blood,surface swing 3,1,4,0.001,80.12,,93,100
+A,blood,tir swing 1,1,0,0.0003,83.1,,91,100
+A,blood,tir swing 1,1,1,0.0003,83.22,,92,100
+A,blood,tir swing 1,1,2,0.0003,83.28,,89,100
+A,blood,tir swing 1,1,3,0.0003,83.84,,98,100
+A,blood,tir swing 1,1,4,0.0003,83.84,,97,100
+A,blood,surface swing 1,1,0,0.001,77.26,,92,100
+A,blood,surface swing 1,1,1,0.001,78.02,,98,100
+A,blood,surface swing 1,1,2,0.001,76.88,,87,100
+A,blood,surface swing 1,1,3,0.001,78.05,,100,100
+A,blood,surface swing 1,1,4,0.001,76.09,,80,100
+C,cifar10,straightened,1,0,3e-05,40.54,41.31,95,100
+C,cifar10,straightened,1,1,3e-05,40.37,41.32,94,100
+C,cifar10,straightened,1,2,3e-05,40.1,41.07,99,100
+C,cifar10,straightened,1,3,3e-05,40.09,41.05,99,100
+C,cifar10,straightened,1,4,3e-05,40.29,41.26,98,100
+C,cifar10,straightened,2,0,0.0001,40.04,40.81,99,100
+C,cifar10,straightened,2,1,0.0001,40.02,41.21,100,100
+C,cifar10,straightened,2,2,0.0001,40.31,40.84,98,100
+C,cifar10,straightened,2,3,0.0001,39.81,40.67,93,100
+C,cifar10,straightened,2,4,0.0001,40.3,40.81,95,100
+C,cifar10,straightened,4,0,0.0001,38.24,39.62,97,100
+C,cifar10,straightened,4,1,0.0001,38.49,39.4,92,100
+C,cifar10,straightened,4,2,0.0001,38.0,38.8,100,100
+C,cifar10,straightened,4,3,0.0001,38.4,39.46,100,100
+C,cifar10,straightened,4,4,0.0001,38.36,38.93,97,100
+C,cifar10,straightened,8,0,0.0001,32.63,33.33,88,100
+C,cifar10,straightened,8,1,0.0001,35.18,36.36,93,100
+C,cifar10,straightened,8,2,0.0001,36.64,37.81,88,100
+C,cifar10,straightened,8,3,0.0001,33.09,33.45,100,100
+C,cifar10,straightened,8,4,0.0001,36.6,37.96,100,100
+C,fashion,straightened,1,0,0.003,82.6,82.75,93,100
+C,fashion,straightened,1,1,0.003,81.8,82.26,91,100
+C,fashion,straightened,1,2,0.003,82.31,82.5,98,100
+C,fashion,straightened,1,3,0.003,81.54,82.09,100,100
+C,fashion,straightened,1,4,0.003,81.24,81.8,91,100
+C,fashion,straightened,2,0,0.001,82.03,82.86,99,100
+C,fashion,straightened,2,1,0.001,82.16,83.15,96,100
+C,fashion,straightened,2,2,0.001,82.43,83.14,89,100
+C,fashion,straightened,2,3,0.001,82.22,83.13,100,100
+C,fashion,straightened,2,4,0.001,82.45,83.38,95,100
+C,fashion,straightened,4,0,0.001,76.02,76.65,99,100
+C,fashion,straightened,4,1,0.001,80.06,80.77,100,100
+C,fashion,straightened,4,2,0.001,75.31,76.11,94,100
+C,fashion,straightened,4,3,0.001,80.21,81.11,100,100
+C,fashion,straightened,4,4,0.001,76.26,76.76,98,100
+C,fashion,straightened,8,0,0.001,74.71,75.99,96,100
+C,fashion,straightened,8,1,0.001,74.87,76.12,95,100
+C,fashion,straightened,8,2,0.001,74.87,75.74,92,100
+C,fashion,straightened,8,3,0.001,74.64,75.57,99,100
+C,fashion,straightened,8,4,0.001,74.98,76.17,97,100

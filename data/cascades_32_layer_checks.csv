@@ -1,0 +1,4 @@
+noise_while_training,limits,layers,lr,seed,test_acc,noise_off_test_acc,best_epoch
+False,True,32,0.0001,0,64.42,83.41,52
+True,False,32,0.0001,0,62.08,62.58,97
+False,False,32,0.0001,0,64.63,74.35,60

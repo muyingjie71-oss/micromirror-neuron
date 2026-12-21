@@ -1,0 +1,81 @@
+dataset,model,depth,seed,lr,test_acc,noise_off_test_acc,best_epoch
+cifar10,total internal reflection,1,0,0.0003,47.78,48.05,99
+cifar10,total internal reflection,1,1,0.0003,48.09,48.56,99
+cifar10,total internal reflection,1,2,0.0003,48.35,48.63,97
+cifar10,total internal reflection,1,3,0.0003,48.01,48.15,95
+cifar10,total internal reflection,1,4,0.0003,48.03,48.43,100
+cifar10,total internal reflection,2,0,0.0003,50.5,51.38,96
+cifar10,total internal reflection,2,1,0.0003,50.77,51.77,96
+cifar10,total internal reflection,2,2,0.0003,50.69,51.09,97
+cifar10,total internal reflection,2,3,0.0003,49.94,50.63,97
+cifar10,total internal reflection,2,4,0.0003,50.61,51.44,98
+cifar10,total internal reflection,4,0,0.0001,50.31,52.36,87
+cifar10,total internal reflection,4,1,0.0001,50.9,52.0,97
+cifar10,total internal reflection,4,2,0.0001,50.84,51.74,91
+cifar10,total internal reflection,4,3,0.0001,50.38,52.04,99
+cifar10,total internal reflection,4,4,0.0001,51.35,52.78,100
+cifar10,total internal reflection,8,0,0.0003,49.08,50.16,97
+cifar10,total internal reflection,8,1,0.0003,48.67,50.15,97
+cifar10,total internal reflection,8,2,0.0003,48.19,50.2,100
+cifar10,total internal reflection,8,3,0.0003,48.38,48.99,97
+cifar10,total internal reflection,8,4,0.0003,48.89,50.1,97
+cifar10,"ReLU, same amplifier, no noise",1,0,0.01,50.88,50.88,58
+cifar10,"ReLU, same amplifier, no noise",1,1,0.01,51.52,51.52,63
+cifar10,"ReLU, same amplifier, no noise",1,2,0.01,50.34,50.34,77
+cifar10,"ReLU, same amplifier, no noise",1,3,0.01,50.38,50.38,74
+cifar10,"ReLU, same amplifier, no noise",1,4,0.01,51.25,51.25,69
+cifar10,"ReLU, same amplifier, no noise",2,0,0.003,51.41,51.41,23
+cifar10,"ReLU, same amplifier, no noise",2,1,0.003,52.11,52.11,17
+cifar10,"ReLU, same amplifier, no noise",2,2,0.003,52.1,52.1,12
+cifar10,"ReLU, same amplifier, no noise",2,3,0.003,52.11,52.11,14
+cifar10,"ReLU, same amplifier, no noise",2,4,0.003,52.04,52.04,28
+cifar10,"ReLU, same amplifier, no noise",4,0,0.01,52.17,52.17,71
+cifar10,"ReLU, same amplifier, no noise",4,1,0.01,52.8,52.8,56
+cifar10,"ReLU, same amplifier, no noise",4,2,0.01,52.56,52.56,60
+cifar10,"ReLU, same amplifier, no noise",4,3,0.01,51.66,51.66,70
+cifar10,"ReLU, same amplifier, no noise",4,4,0.01,52.58,52.58,66
+cifar10,"ReLU, same amplifier, no noise",8,0,0.01,51.34,51.34,79
+cifar10,"ReLU, same amplifier, no noise",8,1,0.01,51.44,51.44,75
+cifar10,"ReLU, same amplifier, no noise",8,2,0.01,51.16,51.16,84
+cifar10,"ReLU, same amplifier, no noise",8,3,0.01,51.51,51.51,78
+cifar10,"ReLU, same amplifier, no noise",8,4,0.01,50.79,50.79,86
+fashion,total internal reflection,1,0,0.0003,86.16,86.63,86
+fashion,total internal reflection,1,1,0.0003,86.24,86.64,100
+fashion,total internal reflection,1,2,0.0003,86.78,87.02,98
+fashion,total internal reflection,1,3,0.0003,86.64,86.97,100
+fashion,total internal reflection,1,4,0.0003,86.68,87.2,96
+fashion,total internal reflection,2,0,0.0003,87.64,88.15,90
+fashion,total internal reflection,2,1,0.0003,87.72,88.27,96
+fashion,total internal reflection,2,2,0.0003,87.87,88.38,99
+fashion,total internal reflection,2,3,0.0003,87.58,88.13,99
+fashion,total internal reflection,2,4,0.0003,87.76,88.75,94
+fashion,total internal reflection,4,0,0.0001,87.35,88.4,76
+fashion,total internal reflection,4,1,0.0001,87.37,88.37,99
+fashion,total internal reflection,4,2,0.0001,87.34,88.24,95
+fashion,total internal reflection,4,3,0.0001,87.39,88.18,95
+fashion,total internal reflection,4,4,0.0001,87.86,88.74,99
+fashion,total internal reflection,8,0,0.0003,87.53,88.28,100
+fashion,total internal reflection,8,1,0.0003,86.83,87.79,99
+fashion,total internal reflection,8,2,0.0003,86.89,88.0,94
+fashion,total internal reflection,8,3,0.0003,87.12,88.02,99
+fashion,total internal reflection,8,4,0.0003,86.75,87.94,97
+fashion,"ReLU, same amplifier, no noise",1,0,0.01,87.99,87.99,77
+fashion,"ReLU, same amplifier, no noise",1,1,0.01,88.5,88.5,89
+fashion,"ReLU, same amplifier, no noise",1,2,0.01,88.16,88.16,71
+fashion,"ReLU, same amplifier, no noise",1,3,0.01,88.16,88.16,84
+fashion,"ReLU, same amplifier, no noise",1,4,0.01,88.28,88.28,83
+fashion,"ReLU, same amplifier, no noise",2,0,0.01,88.61,88.61,72
+fashion,"ReLU, same amplifier, no noise",2,1,0.01,88.21,88.21,83
+fashion,"ReLU, same amplifier, no noise",2,2,0.01,88.67,88.67,83
+fashion,"ReLU, same amplifier, no noise",2,3,0.01,88.16,88.16,49
+fashion,"ReLU, same amplifier, no noise",2,4,0.01,88.64,88.64,83
+fashion,"ReLU, same amplifier, no noise",4,0,0.01,88.66,88.66,72
+fashion,"ReLU, same amplifier, no noise",4,1,0.01,88.19,88.19,58
+fashion,"ReLU, same amplifier, no noise",4,2,0.01,88.38,88.38,92
+fashion,"ReLU, same amplifier, no noise",4,3,0.01,87.98,87.98,65
+fashion,"ReLU, same amplifier, no noise",4,4,0.01,88.73,88.73,65
+fashion,"ReLU, same amplifier, no noise",8,0,0.01,88.69,88.69,68
+fashion,"ReLU, same amplifier, no noise",8,1,0.01,88.59,88.59,65
+fashion,"ReLU, same amplifier, no noise",8,2,0.01,88.52,88.52,66
+fashion,"ReLU, same amplifier, no noise",8,3,0.01,88.14,88.14,84
+fashion,"ReLU, same amplifier, no noise",8,4,0.01,88.12,88.12,64

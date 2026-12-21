@@ -1,0 +1,814 @@
+experiment,task,kind,surface,swing_deg,jitter_percent,read_light_mW,layers,straightened,amplifier,noise_while_training,limits,epochs,lr,seed,test_acc,noise_off_test_acc,best_epoch
+single layer,circles,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.83,,3
+single layer,circles,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,1,99.67,,59
+single layer,circles,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.83,,1
+single layer,circles,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,3,99.83,,24
+single layer,circles,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.67,,50
+single layer,circles,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.0001,0,99.67,,54
+single layer,circles,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.0001,1,99.83,,119
+single layer,circles,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.0001,2,99.67,,63
+single layer,circles,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.0001,3,99.83,,78
+single layer,circles,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.0001,4,98.67,,45
+single layer,circles,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.83,,3
+single layer,circles,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,1,99.67,,1
+single layer,circles,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.67,,1
+single layer,circles,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,3,99.83,,2
+single layer,circles,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.83,,2
+single layer,circles,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.0001,0,99.83,,124
+single layer,circles,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.0001,1,99.83,,150
+single layer,circles,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.0001,2,99.5,,65
+single layer,circles,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.0001,3,99.5,,68
+single layer,circles,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.0001,4,99.33,,62
+single layer,circles,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.67,,28
+single layer,circles,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,1,99.67,,1
+single layer,circles,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.5,,1
+single layer,circles,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,3,99.83,,2
+single layer,circles,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.83,,2
+single layer,circles,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.001,0,99.5,,56
+single layer,circles,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.001,1,99.17,,22
+single layer,circles,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.001,2,99.17,,9
+single layer,circles,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.001,3,98.83,,10
+single layer,circles,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.001,4,98.5,,8
+single layer,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.5,,3
+single layer,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,99.67,,2
+single layer,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.83,,2
+single layer,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,99.67,,2
+single layer,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.67,,2
+single layer,circles,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,0,97.33,,182
+single layer,circles,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,1,96.5,,96
+single layer,circles,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,2,94.83,,37
+single layer,circles,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,3,95.17,,83
+single layer,circles,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,4,95.5,,101
+single layer,moons,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.0003,0,100.0,,176
+single layer,moons,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.0003,1,99.67,,71
+single layer,moons,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.0003,2,100.0,,159
+single layer,moons,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.0003,3,99.17,,64
+single layer,moons,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.0003,4,99.33,,82
+single layer,moons,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,0,100.0,,39
+single layer,moons,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,1,100.0,,25
+single layer,moons,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,2,100.0,,28
+single layer,moons,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,3,100.0,,47
+single layer,moons,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,4,100.0,,27
+single layer,moons,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,0,100.0,,56
+single layer,moons,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,1,100.0,,77
+single layer,moons,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,2,99.83,,41
+single layer,moons,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,3,100.0,,66
+single layer,moons,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,4,100.0,,123
+single layer,moons,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.003,0,100.0,,62
+single layer,moons,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.003,1,100.0,,51
+single layer,moons,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.003,2,100.0,,28
+single layer,moons,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.003,3,99.5,,37
+single layer,moons,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.003,4,99.67,,26
+single layer,moons,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.001,0,100.0,,62
+single layer,moons,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.001,1,100.0,,93
+single layer,moons,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.001,2,99.67,,48
+single layer,moons,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.001,3,100.0,,79
+single layer,moons,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.001,4,100.0,,168
+single layer,moons,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,0,99.17,,44
+single layer,moons,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,1,99.0,,41
+single layer,moons,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,2,98.33,,36
+single layer,moons,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,3,99.17,,52
+single layer,moons,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,4,98.83,,29
+single layer,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,0,99.83,,62
+single layer,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,1,100.0,,116
+single layer,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,2,99.67,,48
+single layer,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,3,100.0,,79
+single layer,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,4,100.0,,199
+single layer,moons,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,94.0,,166
+single layer,moons,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,95.0,,88
+single layer,moons,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,94.33,,27
+single layer,moons,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,96.5,,128
+single layer,moons,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,94.83,,86
+single layer,xor,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.5,,58
+single layer,xor,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,1,99.33,,96
+single layer,xor,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.17,,132
+single layer,xor,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,3,98.33,,5
+single layer,xor,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.33,,38
+single layer,xor,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,0,98.17,,24
+single layer,xor,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,1,98.67,,14
+single layer,xor,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,2,98.83,,132
+single layer,xor,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,3,98.67,,5
+single layer,xor,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.17,,71
+single layer,xor,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,0,99.5,,72
+single layer,xor,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,1,99.0,,42
+single layer,xor,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,2,99.17,,64
+single layer,xor,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,3,99.33,,77
+single layer,xor,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.001,4,99.17,,130
+single layer,xor,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,0,98.17,,33
+single layer,xor,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,1,97.83,,109
+single layer,xor,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,2,98.17,,79
+single layer,xor,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,3,98.5,,229
+single layer,xor,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,4,98.0,,11
+single layer,xor,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,0,99.67,,114
+single layer,xor,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,1,98.83,,44
+single layer,xor,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,2,99.33,,151
+single layer,xor,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,3,98.33,,17
+single layer,xor,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,4,99.33,,99
+single layer,xor,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.03,0,96.83,,75
+single layer,xor,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.03,1,93.17,,12
+single layer,xor,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.03,2,95.0,,210
+single layer,xor,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.03,3,95.83,,89
+single layer,xor,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.03,4,94.83,,165
+single layer,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.33,,144
+single layer,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,98.83,,134
+single layer,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.0,,140
+single layer,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,98.5,,97
+single layer,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,97.17,,7
+single layer,xor,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,0,91.5,,134
+single layer,xor,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,1,89.83,,157
+single layer,xor,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,2,90.83,,159
+single layer,xor,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,3,90.83,,198
+single layer,xor,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.03,4,88.33,,57
+single layer,spiral,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.003,0,99.0,,147
+single layer,spiral,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.003,1,98.67,,184
+single layer,spiral,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.003,2,99.0,,145
+single layer,spiral,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.003,3,99.17,,121
+single layer,spiral,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.003,4,99.0,,225
+single layer,spiral,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,0,97.0,,262
+single layer,spiral,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,1,97.17,,214
+single layer,spiral,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,2,97.17,,202
+single layer,spiral,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,3,96.0,,207
+single layer,spiral,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.01,4,96.0,,236
+single layer,spiral,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,0,98.67,,103
+single layer,spiral,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,1,98.5,,102
+single layer,spiral,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.17,,194
+single layer,spiral,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,3,99.33,,103
+single layer,spiral,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.01,4,98.33,,150
+single layer,spiral,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,0,90.67,,200
+single layer,spiral,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,1,89.17,,185
+single layer,spiral,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,2,90.0,,214
+single layer,spiral,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,3,89.17,,205
+single layer,spiral,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,4,88.0,,156
+single layer,spiral,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,0,97.5,,147
+single layer,spiral,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,1,97.33,,153
+single layer,spiral,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,2,97.67,,192
+single layer,spiral,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,3,98.83,,139
+single layer,spiral,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.01,4,96.83,,149
+single layer,spiral,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,0,83.0,,93
+single layer,spiral,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,1,81.83,,89
+single layer,spiral,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,2,81.17,,124
+single layer,spiral,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,3,81.83,,198
+single layer,spiral,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.003,4,80.33,,64
+single layer,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,95.33,,216
+single layer,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,96.17,,204
+single layer,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,96.33,,170
+single layer,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,96.67,,180
+single layer,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,94.17,,156
+single layer,spiral,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,69.83,,58
+single layer,spiral,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,73.83,,46
+single layer,spiral,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,71.33,,157
+single layer,spiral,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,70.0,,63
+single layer,spiral,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,70.0,,79
+single layer,vowel,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.001,0,53.9,,133
+single layer,vowel,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.001,1,58.66,,171
+single layer,vowel,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.001,2,58.01,,210
+single layer,vowel,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.001,3,55.19,,108
+single layer,vowel,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,300,0.001,4,58.01,,118
+single layer,vowel,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,0,59.74,,127
+single layer,vowel,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,1,62.34,,280
+single layer,vowel,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,2,59.52,,104
+single layer,vowel,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,3,59.74,,92
+single layer,vowel,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,300,0.003,4,62.34,,204
+single layer,vowel,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.003,0,58.01,,81
+single layer,vowel,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.003,1,58.66,,277
+single layer,vowel,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.003,2,61.04,,123
+single layer,vowel,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.003,3,57.36,,91
+single layer,vowel,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,300,0.003,4,61.04,,110
+single layer,vowel,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,0,60.17,,46
+single layer,vowel,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,1,60.17,,50
+single layer,vowel,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,2,61.04,,32
+single layer,vowel,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,3,60.17,,84
+single layer,vowel,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,300,0.01,4,61.9,,62
+single layer,vowel,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,0,58.01,,73
+single layer,vowel,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,1,60.82,,138
+single layer,vowel,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,2,56.71,,88
+single layer,vowel,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,3,58.87,,102
+single layer,vowel,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,300,0.003,4,60.61,,125
+single layer,vowel,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.01,0,57.58,,154
+single layer,vowel,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.01,1,57.14,,129
+single layer,vowel,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.01,2,59.09,,61
+single layer,vowel,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.01,3,61.04,,103
+single layer,vowel,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,300,0.01,4,60.61,,126
+single layer,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,0,58.01,,72
+single layer,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,1,62.77,,229
+single layer,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,2,58.23,,122
+single layer,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,3,58.66,,227
+single layer,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,4,59.74,,149
+single layer,vowel,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,54.33,,183
+single layer,vowel,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,53.25,,45
+single layer,vowel,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,51.95,,96
+single layer,vowel,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,53.46,,150
+single layer,vowel,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,53.25,,42
+single layer,cifar10,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,0,50.72,,97
+single layer,cifar10,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,1,50.29,,99
+single layer,cifar10,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,2,49.49,,91
+single layer,cifar10,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,3,49.56,,94
+single layer,cifar10,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,4,49.65,,88
+single layer,cifar10,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,0,49.87,,100
+single layer,cifar10,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,1,49.33,,94
+single layer,cifar10,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,2,49.19,,94
+single layer,cifar10,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,3,48.9,,93
+single layer,cifar10,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0001,4,50.14,,99
+single layer,cifar10,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0001,0,50.25,,89
+single layer,cifar10,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0001,1,49.95,,96
+single layer,cifar10,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0001,2,49.98,,94
+single layer,cifar10,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0001,3,49.18,,93
+single layer,cifar10,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0001,4,49.87,,100
+single layer,cifar10,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,47.82,,96
+single layer,cifar10,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,48.17,,99
+single layer,cifar10,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,47.03,,92
+single layer,cifar10,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,47.58,,93
+single layer,cifar10,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,48.19,,98
+single layer,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,49.29,,96
+single layer,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,48.76,,97
+single layer,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,48.39,,92
+single layer,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,48.18,,93
+single layer,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,48.07,,98
+single layer,cifar10,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,46.88,,100
+single layer,cifar10,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,46.6,,99
+single layer,cifar10,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,46.6,,95
+single layer,cifar10,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,46.45,,93
+single layer,cifar10,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,46.56,,98
+single layer,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,48.99,,98
+single layer,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,48.35,,99
+single layer,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,48.23,,96
+single layer,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,48.01,,100
+single layer,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,49.03,,100
+single layer,cifar10,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,41.92,,97
+single layer,cifar10,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,41.87,,92
+single layer,cifar10,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,41.53,,98
+single layer,cifar10,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,41.99,,97
+single layer,cifar10,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,41.12,,98
+single layer,fashion,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,87.09,,99
+single layer,fashion,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,87.54,,97
+single layer,fashion,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,87.77,,94
+single layer,fashion,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,87.65,,99
+single layer,fashion,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,87.35,,94
+single layer,fashion,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,87.1,,100
+single layer,fashion,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,86.97,,96
+single layer,fashion,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,86.87,,98
+single layer,fashion,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,87.14,,100
+single layer,fashion,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,86.91,,99
+single layer,fashion,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,87.15,,95
+single layer,fashion,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,87.06,,97
+single layer,fashion,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,87.14,,93
+single layer,fashion,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,87.31,,99
+single layer,fashion,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,87.11,,99
+single layer,fashion,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,86.44,,94
+single layer,fashion,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,86.39,,90
+single layer,fashion,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,86.73,,93
+single layer,fashion,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,86.75,,100
+single layer,fashion,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,86.15,,87
+single layer,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,86.76,,89
+single layer,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,86.87,,95
+single layer,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,86.95,,99
+single layer,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,87.12,,100
+single layer,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,86.92,,100
+single layer,fashion,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,86.01,,97
+single layer,fashion,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,85.52,,95
+single layer,fashion,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,85.91,,99
+single layer,fashion,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,85.53,,99
+single layer,fashion,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,85.27,,96
+single layer,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,87.11,,97
+single layer,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,86.38,,95
+single layer,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,86.82,,99
+single layer,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,86.65,,100
+single layer,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,87.08,,96
+single layer,fashion,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,82.12,,87
+single layer,fashion,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,82.09,,92
+single layer,fashion,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,82.43,,95
+single layer,fashion,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,82.1,,99
+single layer,fashion,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,81.9,,97
+single layer,mnist,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.53,,94
+single layer,mnist,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.5,,95
+single layer,mnist,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.5,,89
+single layer,mnist,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.64,,92
+single layer,mnist,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.61,,87
+single layer,mnist,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.58,,95
+single layer,mnist,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.53,,88
+single layer,mnist,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.49,,86
+single layer,mnist,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.5,,85
+single layer,mnist,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.57,,93
+single layer,mnist,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.47,,94
+single layer,mnist,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.72,,100
+single layer,mnist,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.5,,87
+single layer,mnist,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.73,,98
+single layer,mnist,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.83,,94
+single layer,mnist,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.24,,90
+single layer,mnist,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.55,,100
+single layer,mnist,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.4,,88
+single layer,mnist,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.17,,92
+single layer,mnist,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.26,,99
+single layer,mnist,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.54,,91
+single layer,mnist,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.48,,82
+single layer,mnist,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.49,,93
+single layer,mnist,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.58,,99
+single layer,mnist,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.51,,85
+single layer,mnist,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,96.38,,93
+single layer,mnist,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,96.61,,100
+single layer,mnist,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,96.37,,95
+single layer,mnist,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,96.5,,97
+single layer,mnist,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,96.62,,91
+single layer,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.57,,97
+single layer,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.5,,95
+single layer,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.39,,92
+single layer,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.65,,94
+single layer,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.4,,99
+single layer,mnist,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,92.76,,89
+single layer,mnist,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,93.34,,100
+single layer,mnist,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,92.98,,92
+single layer,mnist,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,92.76,,95
+single layer,mnist,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,92.72,,87
+single layer,blood,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,83.4,,100
+single layer,blood,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,83.54,,90
+single layer,blood,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,84.19,,100
+single layer,blood,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.48,,98
+single layer,blood,mirror,prism,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,84.62,,97
+single layer,blood,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,83.54,,95
+single layer,blood,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,83.48,,92
+single layer,blood,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,84.07,,98
+single layer,blood,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.28,,94
+single layer,blood,mirror,plain,30.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,84.36,,99
+single layer,blood,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,84.24,,99
+single layer,blood,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,83.72,,86
+single layer,blood,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,83.05,,94
+single layer,blood,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.13,,98
+single layer,blood,mirror,prism,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,83.43,,88
+single layer,blood,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,83.63,,90
+single layer,blood,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,81.32,,92
+single layer,blood,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,83.63,,94
+single layer,blood,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.72,,100
+single layer,blood,mirror,plain,10.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,83.89,,96
+single layer,blood,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,83.1,,87
+single layer,blood,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,84.33,,98
+single layer,blood,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,83.05,,99
+single layer,blood,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.57,,100
+single layer,blood,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,83.84,,92
+single layer,blood,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.001,0,81.12,,96
+single layer,blood,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.001,1,81.26,,98
+single layer,blood,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.001,2,78.4,,97
+single layer,blood,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.001,3,80.56,,100
+single layer,blood,mirror,plain,3.0,0.0,0.0,1,False,True,True,True,100,0.001,4,80.12,,93
+single layer,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,83.1,,91
+single layer,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,83.22,,92
+single layer,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,83.28,,89
+single layer,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.84,,98
+single layer,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,83.84,,97
+single layer,blood,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.001,0,77.26,,92
+single layer,blood,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.001,1,78.02,,98
+single layer,blood,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.001,2,76.88,,87
+single layer,blood,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.001,3,78.05,,100
+single layer,blood,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,100,0.001,4,76.09,,80
+"single layer, 30 epochs",fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,30,0.0003,0,86.68,,
+"single layer, 30 epochs",fashion,mirror,plain,1.0,0.0,0.0,1,False,True,True,True,30,0.0003,0,82.25,,
+thermal jitter,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,0,87.0,,
+thermal jitter,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,1,86.23,,
+thermal jitter,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,2,86.46,,
+thermal jitter,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,3,86.31,,
+thermal jitter,fashion,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,4,86.54,,
+thermal jitter,fashion,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0003,0,86.65,,
+thermal jitter,fashion,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0003,1,86.17,,
+thermal jitter,fashion,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0003,2,86.05,,
+thermal jitter,fashion,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0003,3,86.36,,
+thermal jitter,fashion,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0003,4,86.4,,
+thermal jitter,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0003,0,86.45,,
+thermal jitter,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0003,1,86.19,,
+thermal jitter,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0003,2,85.95,,
+thermal jitter,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0003,3,86.12,,
+thermal jitter,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0003,4,86.22,,
+thermal jitter,fashion,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0003,0,83.33,,
+thermal jitter,fashion,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0003,1,82.87,,
+thermal jitter,fashion,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0003,2,83.31,,
+thermal jitter,fashion,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0003,3,82.68,,
+thermal jitter,fashion,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0003,4,82.78,,
+thermal jitter,fashion,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,0,68.54,,
+thermal jitter,fashion,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,1,68.72,,
+thermal jitter,fashion,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,2,68.96,,
+thermal jitter,fashion,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,3,68.89,,
+thermal jitter,fashion,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,4,68.5,,
+thermal jitter,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,0,47.53,,
+thermal jitter,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,1,46.66,,
+thermal jitter,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,2,47.09,,
+thermal jitter,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,3,46.52,,
+thermal jitter,cifar10,mirror,prism,3.0,0.0,0.0,1,False,True,True,True,30,0.0003,4,46.96,,
+thermal jitter,cifar10,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0001,0,46.89,,
+thermal jitter,cifar10,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0001,1,46.63,,
+thermal jitter,cifar10,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0001,2,46.6,,
+thermal jitter,cifar10,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0001,3,46.55,,
+thermal jitter,cifar10,mirror,prism,3.0,1.0,0.0,1,False,True,True,True,30,0.0001,4,46.71,,
+thermal jitter,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0001,0,46.33,,
+thermal jitter,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0001,1,46.59,,
+thermal jitter,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0001,2,46.29,,
+thermal jitter,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0001,3,46.35,,
+thermal jitter,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,30,0.0001,4,46.19,,
+thermal jitter,cifar10,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0001,0,42.74,,
+thermal jitter,cifar10,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0001,1,42.32,,
+thermal jitter,cifar10,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0001,2,42.43,,
+thermal jitter,cifar10,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0001,3,42.05,,
+thermal jitter,cifar10,mirror,prism,3.0,10.0,0.0,1,False,True,True,True,30,0.0001,4,42.54,,
+thermal jitter,cifar10,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,0,32.01,,
+thermal jitter,cifar10,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,1,32.17,,
+thermal jitter,cifar10,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,2,30.06,,
+thermal jitter,cifar10,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,3,31.96,,
+thermal jitter,cifar10,mirror,prism,3.0,30.0,0.0,1,False,True,True,True,30,0.0001,4,32.21,,
+reference without amplifier,circles,linear,,,,,1,False,False,True,True,300,0.003,0,63.67,,98
+reference without amplifier,circles,linear,,,,,1,False,False,True,True,300,0.003,1,64.83,,10
+reference without amplifier,circles,linear,,,,,1,False,False,True,True,300,0.003,2,60.5,,73
+reference without amplifier,circles,linear,,,,,1,False,False,True,True,300,0.003,3,63.17,,107
+reference without amplifier,circles,linear,,,,,1,False,False,True,True,300,0.003,4,59.67,,106
+reference without amplifier,circles,relu,,,,,1,False,False,True,True,300,0.0003,0,99.67,,121
+reference without amplifier,circles,relu,,,,,1,False,False,True,True,300,0.0003,1,99.5,,53
+reference without amplifier,circles,relu,,,,,1,False,False,True,True,300,0.0003,2,99.67,,114
+reference without amplifier,circles,relu,,,,,1,False,False,True,True,300,0.0003,3,99.67,,79
+reference without amplifier,circles,relu,,,,,1,False,False,True,True,300,0.0003,4,99.67,,67
+reference without amplifier,moons,linear,,,,,1,False,False,True,True,300,0.01,0,87.5,,5
+reference without amplifier,moons,linear,,,,,1,False,False,True,True,300,0.01,1,88.5,,10
+reference without amplifier,moons,linear,,,,,1,False,False,True,True,300,0.01,2,87.67,,3
+reference without amplifier,moons,linear,,,,,1,False,False,True,True,300,0.01,3,87.83,,13
+reference without amplifier,moons,linear,,,,,1,False,False,True,True,300,0.01,4,88.17,,14
+reference without amplifier,moons,relu,,,,,1,False,False,True,True,300,0.003,0,100.0,,74
+reference without amplifier,moons,relu,,,,,1,False,False,True,True,300,0.003,1,100.0,,113
+reference without amplifier,moons,relu,,,,,1,False,False,True,True,300,0.003,2,100.0,,86
+reference without amplifier,moons,relu,,,,,1,False,False,True,True,300,0.003,3,100.0,,101
+reference without amplifier,moons,relu,,,,,1,False,False,True,True,300,0.003,4,100.0,,123
+reference without amplifier,xor,linear,,,,,1,False,False,True,True,300,0.001,0,60.83,,1
+reference without amplifier,xor,linear,,,,,1,False,False,True,True,300,0.001,1,65.5,,31
+reference without amplifier,xor,linear,,,,,1,False,False,True,True,300,0.001,2,66.5,,28
+reference without amplifier,xor,linear,,,,,1,False,False,True,True,300,0.001,3,63.83,,67
+reference without amplifier,xor,linear,,,,,1,False,False,True,True,300,0.001,4,64.83,,1
+reference without amplifier,xor,relu,,,,,1,False,False,True,True,300,0.003,0,99.83,,37
+reference without amplifier,xor,relu,,,,,1,False,False,True,True,300,0.003,1,100.0,,36
+reference without amplifier,xor,relu,,,,,1,False,False,True,True,300,0.003,2,99.67,,52
+reference without amplifier,xor,relu,,,,,1,False,False,True,True,300,0.003,3,99.33,,14
+reference without amplifier,xor,relu,,,,,1,False,False,True,True,300,0.003,4,99.83,,44
+reference without amplifier,spiral,linear,,,,,1,False,False,True,True,300,0.001,0,68.5,,12
+reference without amplifier,spiral,linear,,,,,1,False,False,True,True,300,0.001,1,68.5,,10
+reference without amplifier,spiral,linear,,,,,1,False,False,True,True,300,0.001,2,68.17,,9
+reference without amplifier,spiral,linear,,,,,1,False,False,True,True,300,0.001,3,68.67,,15
+reference without amplifier,spiral,linear,,,,,1,False,False,True,True,300,0.001,4,68.33,,26
+reference without amplifier,spiral,relu,,,,,1,False,False,True,True,300,0.003,0,99.17,,174
+reference without amplifier,spiral,relu,,,,,1,False,False,True,True,300,0.003,1,99.33,,171
+reference without amplifier,spiral,relu,,,,,1,False,False,True,True,300,0.003,2,99.33,,143
+reference without amplifier,spiral,relu,,,,,1,False,False,True,True,300,0.003,3,99.0,,200
+reference without amplifier,spiral,relu,,,,,1,False,False,True,True,300,0.003,4,99.0,,197
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,0,47.78,48.05,99
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,1,48.09,48.56,99
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,2,48.35,48.63,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,3,48.01,48.15,95
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,4,48.03,48.43,100
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,0,50.5,51.38,96
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,1,50.77,51.77,96
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,2,50.69,51.09,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,3,49.94,50.63,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,4,50.61,51.44,98
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,0,50.31,52.36,87
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,1,50.9,52.0,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,2,50.84,51.74,91
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,3,50.38,52.04,99
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,4,51.35,52.78,100
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,0,49.08,50.16,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,1,48.67,50.15,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,2,48.19,50.2,100
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,3,48.38,48.99,97
+cascade without light limit,cifar10,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,4,48.89,50.1,97
+cascade without light limit,cifar10,relu,,,,,1,False,True,True,True,100,0.01,0,50.88,50.88,58
+cascade without light limit,cifar10,relu,,,,,1,False,True,True,True,100,0.01,1,51.52,51.52,63
+cascade without light limit,cifar10,relu,,,,,1,False,True,True,True,100,0.01,2,50.34,50.34,77
+cascade without light limit,cifar10,relu,,,,,1,False,True,True,True,100,0.01,3,50.38,50.38,74
+cascade without light limit,cifar10,relu,,,,,1,False,True,True,True,100,0.01,4,51.25,51.25,69
+cascade without light limit,cifar10,relu,,,,,2,False,True,True,True,100,0.003,0,51.41,51.41,23
+cascade without light limit,cifar10,relu,,,,,2,False,True,True,True,100,0.003,1,52.11,52.11,17
+cascade without light limit,cifar10,relu,,,,,2,False,True,True,True,100,0.003,2,52.1,52.1,12
+cascade without light limit,cifar10,relu,,,,,2,False,True,True,True,100,0.003,3,52.11,52.11,14
+cascade without light limit,cifar10,relu,,,,,2,False,True,True,True,100,0.003,4,52.04,52.04,28
+cascade without light limit,cifar10,relu,,,,,4,False,True,True,True,100,0.01,0,52.17,52.17,71
+cascade without light limit,cifar10,relu,,,,,4,False,True,True,True,100,0.01,1,52.8,52.8,56
+cascade without light limit,cifar10,relu,,,,,4,False,True,True,True,100,0.01,2,52.56,52.56,60
+cascade without light limit,cifar10,relu,,,,,4,False,True,True,True,100,0.01,3,51.66,51.66,70
+cascade without light limit,cifar10,relu,,,,,4,False,True,True,True,100,0.01,4,52.58,52.58,66
+cascade without light limit,cifar10,relu,,,,,8,False,True,True,True,100,0.01,0,51.34,51.34,79
+cascade without light limit,cifar10,relu,,,,,8,False,True,True,True,100,0.01,1,51.44,51.44,75
+cascade without light limit,cifar10,relu,,,,,8,False,True,True,True,100,0.01,2,51.16,51.16,84
+cascade without light limit,cifar10,relu,,,,,8,False,True,True,True,100,0.01,3,51.51,51.51,78
+cascade without light limit,cifar10,relu,,,,,8,False,True,True,True,100,0.01,4,50.79,50.79,86
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,0,86.16,86.63,86
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,1,86.24,86.64,100
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,2,86.78,87.02,98
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,3,86.64,86.97,100
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,1,False,True,True,True,100,0.0003,4,86.68,87.2,96
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,0,87.64,88.15,90
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,1,87.72,88.27,96
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,2,87.87,88.38,99
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,3,87.58,88.13,99
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,2,False,True,True,True,100,0.0003,4,87.76,88.75,94
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,0,87.35,88.4,76
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,1,87.37,88.37,99
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,2,87.34,88.24,95
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,3,87.39,88.18,95
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,4,False,True,True,True,100,0.0001,4,87.86,88.74,99
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,0,87.53,88.28,100
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,1,86.83,87.79,99
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,2,86.89,88.0,94
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,3,87.12,88.02,99
+cascade without light limit,fashion,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,4,86.75,87.94,97
+cascade without light limit,fashion,relu,,,,,1,False,True,True,True,100,0.01,0,87.99,87.99,77
+cascade without light limit,fashion,relu,,,,,1,False,True,True,True,100,0.01,1,88.5,88.5,89
+cascade without light limit,fashion,relu,,,,,1,False,True,True,True,100,0.01,2,88.16,88.16,71
+cascade without light limit,fashion,relu,,,,,1,False,True,True,True,100,0.01,3,88.16,88.16,84
+cascade without light limit,fashion,relu,,,,,1,False,True,True,True,100,0.01,4,88.28,88.28,83
+cascade without light limit,fashion,relu,,,,,2,False,True,True,True,100,0.01,0,88.61,88.61,72
+cascade without light limit,fashion,relu,,,,,2,False,True,True,True,100,0.01,1,88.21,88.21,83
+cascade without light limit,fashion,relu,,,,,2,False,True,True,True,100,0.01,2,88.67,88.67,83
+cascade without light limit,fashion,relu,,,,,2,False,True,True,True,100,0.01,3,88.16,88.16,49
+cascade without light limit,fashion,relu,,,,,2,False,True,True,True,100,0.01,4,88.64,88.64,83
+cascade without light limit,fashion,relu,,,,,4,False,True,True,True,100,0.01,0,88.66,88.66,72
+cascade without light limit,fashion,relu,,,,,4,False,True,True,True,100,0.01,1,88.19,88.19,58
+cascade without light limit,fashion,relu,,,,,4,False,True,True,True,100,0.01,2,88.38,88.38,92
+cascade without light limit,fashion,relu,,,,,4,False,True,True,True,100,0.01,3,87.98,87.98,65
+cascade without light limit,fashion,relu,,,,,4,False,True,True,True,100,0.01,4,88.73,88.73,65
+cascade without light limit,fashion,relu,,,,,8,False,True,True,True,100,0.01,0,88.69,88.69,68
+cascade without light limit,fashion,relu,,,,,8,False,True,True,True,100,0.01,1,88.59,88.59,65
+cascade without light limit,fashion,relu,,,,,8,False,True,True,True,100,0.01,2,88.52,88.52,66
+cascade without light limit,fashion,relu,,,,,8,False,True,True,True,100,0.01,3,88.14,88.14,84
+cascade without light limit,fashion,relu,,,,,8,False,True,True,True,100,0.01,4,88.12,88.12,64
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,3e-05,0,40.54,41.31,95
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,3e-05,1,40.37,41.32,94
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,3e-05,2,40.1,41.07,99
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,3e-05,3,40.09,41.05,99
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,3e-05,4,40.29,41.26,98
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.0001,0,40.04,40.81,99
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.0001,1,40.02,41.21,100
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.0001,2,40.31,40.84,98
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.0001,3,39.81,40.67,93
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.0001,4,40.3,40.81,95
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.0001,0,38.24,39.62,97
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.0001,1,38.49,39.4,92
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.0001,2,38.0,38.8,100
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.0001,3,38.4,39.46,100
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.0001,4,38.36,38.93,97
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.0001,0,32.63,33.33,88
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.0001,1,35.18,36.36,93
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.0001,2,36.64,37.81,88
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.0001,3,33.09,33.45,100
+straightened control,cifar10,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.0001,4,36.6,37.96,100
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,0.003,0,82.6,82.75,93
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,0.003,1,81.8,82.26,91
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,0.003,2,82.31,82.5,98
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,0.003,3,81.54,82.09,100
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,1,True,True,True,True,100,0.003,4,81.24,81.8,91
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.001,0,82.03,82.86,99
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.001,1,82.16,83.15,96
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.001,2,82.43,83.14,89
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.001,3,82.22,83.13,100
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,2,True,True,True,True,100,0.001,4,82.45,83.38,95
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.001,0,76.02,76.65,99
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.001,1,80.06,80.77,100
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.001,2,75.31,76.11,94
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.001,3,80.21,81.11,100
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,4,True,True,True,True,100,0.001,4,76.26,76.76,98
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.001,0,74.71,75.99,96
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.001,1,74.87,76.12,95
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.001,2,74.87,75.74,92
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.001,3,74.64,75.57,99
+straightened control,fashion,mirror,prism,3.0,3.0,0.0,8,True,True,True,True,100,0.001,4,74.98,76.17,97
+light limit,fashion,mirror,prism,3.0,3.0,0.0,8,False,True,True,True,100,0.0003,0,87.57,88.08,
+light limit,fashion,mirror,prism,3.0,3.0,1.7,8,False,True,True,True,100,0.0003,0,85.69,87.23,
+light limit,fashion,mirror,prism,3.0,3.0,3.4,8,False,True,True,True,100,0.0003,0,86.46,88.04,
+light limit,fashion,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,0,87.2,88.02,
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,0,47.89,48.48,99
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,1,48.0,47.96,97
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,2,47.76,48.38,94
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,3,47.52,48.03,94
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,4,48.43,48.47,98
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,0,50.78,51.59,98
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,1,50.66,51.83,99
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,2,51.15,51.95,97
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,3,49.74,50.93,97
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,4,50.7,51.35,96
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,0,51.38,52.61,98
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,1,51.13,52.62,100
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,2,51.04,52.85,96
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,3,51.41,52.65,92
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,4,51.16,52.77,97
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,0,49.24,50.66,96
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,1,49.72,51.53,99
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,2,49.04,50.59,100
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,3,49.01,50.33,99
+cascade with light limit,cifar10,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,4,49.19,51.36,98
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,0,86.56,87.21,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,1,86.17,86.57,93
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,2,86.34,86.95,98
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,3,86.15,86.78,96
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,1,False,True,True,True,100,0.0003,4,86.4,86.68,99
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,0,87.46,88.37,98
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,1,88.11,88.92,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,2,87.72,88.66,94
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,3,87.96,88.76,99
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,2,False,True,True,True,100,0.0003,4,87.79,88.55,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,0,87.85,89.08,81
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,1,88.17,88.83,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,2,87.79,88.49,80
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,3,87.5,88.39,89
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,4,False,True,True,True,100,0.0001,4,87.62,88.44,80
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,0,87.2,88.02,97
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,1,87.19,87.97,96
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,2,87.39,88.25,98
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,3,87.19,88.04,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,8,False,True,True,True,100,0.0003,4,87.41,88.21,94
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,16,False,True,True,True,100,0.0003,0,86.04,87.11,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,True,True,100,0.0003,0,59.64,62.65,4
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,True,True,100,0.001,0,47.81,54.33,1
+cascade with light limit,fashion,relu,,,,,8,False,True,True,True,100,0.01,0,88.59,88.59,78
+cascade with light limit,fashion,relu,,,,,16,False,True,True,True,100,0.001,0,87.91,87.91,47
+cascade with light limit,fashion,relu,,,,,16,False,True,True,True,100,0.01,0,88.31,88.31,81
+cascade with light limit,fashion,relu,,,,,32,False,True,True,True,100,0.001,0,88.02,88.02,90
+cascade with light limit,fashion,relu,,,,,32,False,True,True,True,100,0.01,0,77.47,77.47,99
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,16,False,True,True,True,100,0.0003,1,86.4,87.48,99
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,16,False,True,True,True,100,0.0003,2,86.65,87.62,99
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,16,False,True,True,True,100,0.0003,3,86.34,87.52,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,16,False,True,True,True,100,0.0003,4,86.24,87.8,100
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,True,True,100,3e-05,0,70.95,74.18,98
+cascade with light limit,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,True,True,100,0.0001,0,77.76,79.09,96
+32-layer check,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,False,True,100,0.0001,0,64.42,83.41,52
+32-layer check,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,True,False,100,0.0001,0,62.08,62.58,97
+32-layer check,fashion,mirror,prism,3.0,3.0,6.8,32,False,True,False,False,100,0.0001,0,64.63,74.35,60
+reference,blood,linear,,,,,1,False,True,True,True,100,0.003,0,81.53,,96
+reference,blood,linear,,,,,1,False,True,True,True,100,0.003,1,81.53,,89
+reference,blood,linear,,,,,1,False,True,True,True,100,0.003,2,81.2,,77
+reference,blood,linear,,,,,1,False,True,True,True,100,0.003,3,81.2,,74
+reference,blood,linear,,,,,1,False,True,True,True,100,0.003,4,80.91,,61
+reference,blood,relu,,,,,1,False,True,True,True,100,0.003,0,84.77,,55
+reference,blood,relu,,,,,1,False,True,True,True,100,0.003,1,84.6,,29
+reference,blood,relu,,,,,1,False,True,True,True,100,0.003,2,84.77,,48
+reference,blood,relu,,,,,1,False,True,True,True,100,0.003,3,84.27,,30
+reference,blood,relu,,,,,1,False,True,True,True,100,0.003,4,84.95,,53
+reference,cifar10,linear,,,,,1,False,True,True,True,100,0.01,0,41.07,,74
+reference,cifar10,linear,,,,,1,False,True,True,True,100,0.01,1,41.72,,98
+reference,cifar10,linear,,,,,1,False,True,True,True,100,0.01,2,41.49,,93
+reference,cifar10,linear,,,,,1,False,True,True,True,100,0.01,3,41.31,,90
+reference,cifar10,linear,,,,,1,False,True,True,True,100,0.01,4,41.04,,96
+reference,cifar10,relu,,,,,1,False,True,True,True,100,0.01,0,51.06,,60
+reference,cifar10,relu,,,,,1,False,True,True,True,100,0.01,1,51.09,,66
+reference,cifar10,relu,,,,,1,False,True,True,True,100,0.01,2,51.25,,65
+reference,cifar10,relu,,,,,1,False,True,True,True,100,0.01,3,51.5,,84
+reference,cifar10,relu,,,,,1,False,True,True,True,100,0.01,4,50.57,,59
+reference,circles,relu,,,,,1,False,True,True,True,300,0.01,0,99.67,,1
+reference,circles,relu,,,,,1,False,True,True,True,300,0.01,1,99.83,,3
+reference,circles,relu,,,,,1,False,True,True,True,300,0.01,2,99.83,,2
+reference,circles,relu,,,,,1,False,True,True,True,300,0.01,3,99.83,,1
+reference,circles,relu,,,,,1,False,True,True,True,300,0.01,4,99.83,,1
+reference,fashion,linear,,,,,1,False,True,True,True,100,0.01,0,84.01,,80
+reference,fashion,linear,,,,,1,False,True,True,True,100,0.01,1,83.82,,66
+reference,fashion,linear,,,,,1,False,True,True,True,100,0.01,2,84.29,,86
+reference,fashion,linear,,,,,1,False,True,True,True,100,0.01,3,84.02,,84
+reference,fashion,linear,,,,,1,False,True,True,True,100,0.01,4,84.04,,79
+reference,fashion,relu,,,,,1,False,True,True,True,100,0.01,0,88.27,,84
+reference,fashion,relu,,,,,1,False,True,True,True,100,0.01,1,88.3,,85
+reference,fashion,relu,,,,,1,False,True,True,True,100,0.01,2,87.89,,74
+reference,fashion,relu,,,,,1,False,True,True,True,100,0.01,3,88.28,,78
+reference,fashion,relu,,,,,1,False,True,True,True,100,0.01,4,88.08,,76
+reference,mnist,linear,,,,,1,False,True,True,True,100,0.01,0,92.48,,66
+reference,mnist,linear,,,,,1,False,True,True,True,100,0.01,1,92.51,,80
+reference,mnist,linear,,,,,1,False,True,True,True,100,0.01,2,92.59,,73
+reference,mnist,linear,,,,,1,False,True,True,True,100,0.01,3,92.29,,56
+reference,mnist,linear,,,,,1,False,True,True,True,100,0.01,4,92.48,,76
+reference,mnist,relu,,,,,1,False,True,True,True,100,0.003,0,97.57,,50
+reference,mnist,relu,,,,,1,False,True,True,True,100,0.003,1,97.62,,66
+reference,mnist,relu,,,,,1,False,True,True,True,100,0.003,2,97.79,,93
+reference,mnist,relu,,,,,1,False,True,True,True,100,0.003,3,97.95,,73
+reference,mnist,relu,,,,,1,False,True,True,True,100,0.003,4,97.74,,65
+reference,moons,relu,,,,,1,False,True,True,True,300,0.001,0,100.0,,191
+reference,moons,relu,,,,,1,False,True,True,True,300,0.001,1,99.0,,36
+reference,moons,relu,,,,,1,False,True,True,True,300,0.001,2,100.0,,197
+reference,moons,relu,,,,,1,False,True,True,True,300,0.001,3,100.0,,295
+reference,moons,relu,,,,,1,False,True,True,True,300,0.001,4,99.33,,40
+reference,spiral,relu,,,,,1,False,True,True,True,300,0.003,0,99.33,,78
+reference,spiral,relu,,,,,1,False,True,True,True,300,0.003,1,99.0,,121
+reference,spiral,relu,,,,,1,False,True,True,True,300,0.003,2,99.5,,86
+reference,spiral,relu,,,,,1,False,True,True,True,300,0.003,3,99.17,,76
+reference,spiral,relu,,,,,1,False,True,True,True,300,0.003,4,99.33,,74
+reference,vowel,linear,,,,,1,False,True,True,True,300,0.03,0,45.89,,110
+reference,vowel,linear,,,,,1,False,True,True,True,300,0.03,1,46.1,,87
+reference,vowel,linear,,,,,1,False,True,True,True,300,0.03,2,46.32,,116
+reference,vowel,linear,,,,,1,False,True,True,True,300,0.03,3,44.81,,132
+reference,vowel,linear,,,,,1,False,True,True,True,300,0.03,4,45.67,,132
+reference,vowel,relu,,,,,1,False,True,True,True,300,0.01,0,58.01,,74
+reference,vowel,relu,,,,,1,False,True,True,True,300,0.01,1,58.23,,42
+reference,vowel,relu,,,,,1,False,True,True,True,300,0.01,2,60.61,,39
+reference,vowel,relu,,,,,1,False,True,True,True,300,0.01,3,59.52,,251
+reference,vowel,relu,,,,,1,False,True,True,True,300,0.01,4,61.9,,133
+reference,xor,relu,,,,,1,False,True,True,True,300,0.01,0,99.5,,11
+reference,xor,relu,,,,,1,False,True,True,True,300,0.01,1,99.83,,26
+reference,xor,relu,,,,,1,False,True,True,True,300,0.01,2,100.0,,41
+reference,xor,relu,,,,,1,False,True,True,True,300,0.01,3,99.83,,39
+reference,xor,relu,,,,,1,False,True,True,True,300,0.01,4,99.83,,25
+jitter check,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,83.6,83.81,97
+jitter check,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,83.37,84.22,99
+jitter check,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,83.66,83.98,95
+jitter check,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,83.6,83.75,100
+jitter check,blood,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,83.78,84.07,99
+jitter check,blood,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,0,82.99,82.87,96
+jitter check,blood,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,1,82.67,83.57,98
+jitter check,blood,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,2,83.28,83.51,95
+jitter check,blood,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,3,83.19,83.31,98
+jitter check,blood,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,4,83.37,84.04,99
+jitter check,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,49.0,49.44,98
+jitter check,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,48.27,48.41,100
+jitter check,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,48.55,48.91,99
+jitter check,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,47.75,47.99,97
+jitter check,cifar10,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,48.47,48.76,96
+jitter check,cifar10,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,0,48.19,49.11,98
+jitter check,cifar10,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,1,47.47,48.06,100
+jitter check,cifar10,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,2,47.5,48.07,92
+jitter check,cifar10,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,3,47.49,47.93,95
+jitter check,cifar10,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,4,48.13,49.08,98
+jitter check,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.5,99.67,3
+jitter check,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,99.67,99.67,2
+jitter check,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.83,99.83,2
+jitter check,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,99.67,99.67,2
+jitter check,circles,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,99.67,99.67,2
+jitter check,circles,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,0,100.0,99.83,13
+jitter check,circles,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,1,99.5,99.83,2
+jitter check,circles,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,2,99.5,99.33,1
+jitter check,circles,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,3,99.67,99.83,2
+jitter check,circles,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,4,99.83,99.83,4
+jitter check,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,86.89,86.98,97
+jitter check,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,86.41,86.8,97
+jitter check,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,86.55,86.76,87
+jitter check,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,86.97,86.9,100
+jitter check,fashion,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,86.72,86.93,94
+jitter check,fashion,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,0,86.72,86.98,91
+jitter check,fashion,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,1,85.76,86.39,94
+jitter check,fashion,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,2,86.03,86.79,98
+jitter check,fashion,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,3,86.25,86.73,100
+jitter check,fashion,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,4,86.51,87.03,98
+jitter check,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,0,97.52,97.59,91
+jitter check,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,1,97.74,97.73,98
+jitter check,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,2,97.29,97.42,99
+jitter check,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,3,97.6,97.63,95
+jitter check,mnist,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,100,0.0003,4,97.49,97.41,93
+jitter check,mnist,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,0,97.12,97.39,81
+jitter check,mnist,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,1,97.25,97.42,88
+jitter check,mnist,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,2,96.96,97.31,94
+jitter check,mnist,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,3,97.35,97.64,99
+jitter check,mnist,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,100,0.0003,4,97.25,97.52,84
+jitter check,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,0,99.83,100.0,62
+jitter check,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,1,100.0,100.0,116
+jitter check,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,2,99.67,99.83,48
+jitter check,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,3,100.0,100.0,79
+jitter check,moons,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.001,4,100.0,100.0,199
+jitter check,moons,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.001,0,99.67,100.0,67
+jitter check,moons,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.001,1,99.83,100.0,44
+jitter check,moons,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.001,2,99.67,99.67,44
+jitter check,moons,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.001,3,99.33,99.67,31
+jitter check,moons,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.001,4,99.5,99.67,39
+jitter check,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,95.5,99.17,216
+jitter check,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,96.0,98.33,199
+jitter check,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,96.17,98.0,183
+jitter check,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,97.83,98.5,253
+jitter check,spiral,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,93.5,95.5,156
+jitter check,spiral,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,0,92.83,95.83,225
+jitter check,spiral,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,1,91.83,96.0,218
+jitter check,spiral,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,2,92.83,94.17,137
+jitter check,spiral,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,3,92.5,95.17,117
+jitter check,spiral,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,4,90.5,91.67,126
+jitter check,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,0,58.01,58.87,72
+jitter check,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,1,62.77,63.64,229
+jitter check,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,2,58.23,57.36,122
+jitter check,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,3,58.66,59.52,227
+jitter check,vowel,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.003,4,59.74,61.04,149
+jitter check,vowel,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.003,0,59.31,58.66,72
+jitter check,vowel,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.003,1,60.39,61.9,123
+jitter check,vowel,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.003,2,56.93,58.66,132
+jitter check,vowel,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.003,3,59.74,61.04,141
+jitter check,vowel,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.003,4,59.31,60.61,166
+jitter check,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,0,99.33,99.67,144
+jitter check,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,1,98.83,99.17,134
+jitter check,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,2,99.0,99.17,140
+jitter check,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,3,98.5,99.17,97
+jitter check,xor,mirror,prism,1.0,0.0,0.0,1,False,True,True,True,300,0.01,4,97.17,97.67,7
+jitter check,xor,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,0,97.33,98.5,120
+jitter check,xor,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,1,97.67,99.0,72
+jitter check,xor,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,2,96.67,98.5,69
+jitter check,xor,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,3,97.17,98.17,5
+jitter check,xor,mirror,prism,1.0,3.0,0.0,1,False,True,True,True,300,0.01,4,96.17,97.33,27
+reference,cifar10,linear,,,,,1,False,True,True,True,30,0.01,0,41.56,,29
+reference,cifar10,linear,,,,,1,False,True,True,True,30,0.01,1,40.87,,23
+reference,cifar10,linear,,,,,1,False,True,True,True,30,0.01,2,41.49,,30
+reference,cifar10,linear,,,,,1,False,True,True,True,30,0.01,3,41.49,,29
+reference,cifar10,linear,,,,,1,False,True,True,True,30,0.01,4,41.73,,29
+reference,cifar10,relu,,,,,1,False,True,True,True,30,0.01,0,52.24,,27
+reference,cifar10,relu,,,,,1,False,True,True,True,30,0.01,1,52.26,,30
+reference,cifar10,relu,,,,,1,False,True,True,True,30,0.01,2,51.96,,30
+reference,cifar10,relu,,,,,1,False,True,True,True,30,0.01,3,52.56,,28
+reference,cifar10,relu,,,,,1,False,True,True,True,30,0.01,4,52.16,,29
+reference,fashion,linear,,,,,1,False,True,True,True,30,0.01,0,84.14,,28
+reference,fashion,linear,,,,,1,False,True,True,True,30,0.01,1,84.31,,29
+reference,fashion,linear,,,,,1,False,True,True,True,30,0.01,2,84.07,,29
+reference,fashion,linear,,,,,1,False,True,True,True,30,0.01,3,84.05,,24
+reference,fashion,linear,,,,,1,False,True,True,True,30,0.01,4,84.11,,23
+reference,fashion,relu,,,,,1,False,True,True,True,30,0.01,0,88.32,,29
+reference,fashion,relu,,,,,1,False,True,True,True,30,0.01,1,88.08,,27
+reference,fashion,relu,,,,,1,False,True,True,True,30,0.01,2,88.64,,30
+reference,fashion,relu,,,,,1,False,True,True,True,30,0.01,3,88.07,,28
+reference,fashion,relu,,,,,1,False,True,True,True,30,0.01,4,88.1,,28

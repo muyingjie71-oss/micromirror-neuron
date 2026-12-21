@@ -1,0 +1,29 @@
+{
+  "title": "Code and data for ‘All-optical neurons from radiation pressure and total internal reflection’",
+  "upload_type": "software",
+  "description": "<p>Code and data for the paper <em>All-optical neurons from radiation pressure and total internal reflection</em>.</p><p>In a micromirror neuron, signal light tilts a micromirror on torsion hinges by radiation pressure, and the tilt carries a separate, brighter read beam across the critical angle of a prism, where total internal reflection turns the weighted sum of the signal beams into a response much like a rectified linear unit. The record holds the model of the neuron and its networks, the scripts that train every network in the paper with the learning rate of each setting, the test accuracy of every network, the scripts and data that draw Figs 1–5, Extended Data Figs 1–6, Extended Data Tables 1 and 2 and Supplementary Figs 1 and 2, and the source data of every figure, one workbook per figure.</p><p>Code: MIT licence. Data, source data and renderings: CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Liu, Congchao",
+      "affiliation": "East China University of Science and Technology"
+    },
+    {
+      "name": "Peng, Weilong",
+      "affiliation": "East China University of Science and Technology"
+    },
+    {
+      "name": "Mu, Yingjie",
+      "affiliation": "Meiji University"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "optical neural networks",
+    "all-optical activation",
+    "radiation pressure",
+    "total internal reflection",
+    "micromirror",
+    "optomechanics"
+  ],
+  "access_right": "open"
+}
