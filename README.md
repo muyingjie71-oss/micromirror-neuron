@@ -131,8 +131,8 @@ Accuracies are in percent. Swings are in degrees, thermal jitter is given as a p
 If you use this code or data, please cite the paper and this repository (`CITATION.cff` holds the details). The
 repository is archived at Zenodo, and https://doi.org/10.5281/zenodo.25478901 leads to its latest version. Version
 1.0.1, the version that the paper describes, has the DOI https://doi.org/10.5281/zenodo.25479069. To cite it: Liu, C.,
-Peng, W. & Mu, Y. Code and data for ‘All-optical neurons from radiation pressure and total internal reflection’.
-Zenodo https://doi.org/10.5281/zenodo.25479069 (2026).
+Peng, W., Mu, Y., Wang, H. & Li, G. Code and data for ‘All-optical neurons from radiation pressure and total internal
+reflection’. Zenodo https://doi.org/10.5281/zenodo.25479069 (2026).
 
 ## License
 

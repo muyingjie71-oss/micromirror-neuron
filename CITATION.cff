@@ -20,6 +20,12 @@ authors:
   - family-names: Mu
     given-names: Yingjie
     affiliation: "Meiji University"
+  - family-names: Wang
+    given-names: Hongshuo
+    affiliation: "East China University of Science and Technology"
+  - family-names: Li
+    given-names: Gen
+    affiliation: "East China University of Science and Technology"
 keywords:
   - optical neural networks
   - all-optical activation
@@ -37,3 +43,7 @@ preferred-citation:
       given-names: Weilong
     - family-names: Mu
       given-names: Yingjie
+    - family-names: Wang
+      given-names: Hongshuo
+    - family-names: Li
+      given-names: Gen
